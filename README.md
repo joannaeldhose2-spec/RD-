@@ -1,3 +1,2 @@
 #RD notes
-GIT 
 
