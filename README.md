@@ -1,3 +1,1 @@
-#RD notes
-GIT 
-
+GIT
